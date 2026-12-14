@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1230 420" role="img" aria-labelledby="title desc"><title id="title">Frost Signal, winter shelter instruments</title><desc id="desc">A woven frost-covered shelter flap and oxidized metal buckle on a snow cabin field notebook plate.</desc><defs>
+<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#3d576b"/><stop offset=".55" stop-color="#2c4051"/><stop offset="1" stop-color="#243640"/></linearGradient>
+<linearGradient id="metal"><stop stop-color="#4f6c73"/><stop offset=".29" stop-color="#b8c9bf"/><stop offset=".52" stop-color="#76928e"/><stop offset=".59" stop-color="#657f7e"/><stop offset="1" stop-color="#be9d7d"/></linearGradient>
+<linearGradient id="canvas" x2="0" y2="1"><stop stop-color="#879aab"/><stop offset="1" stop-color="#586f82"/></linearGradient>
+<linearGradient id="snow" x2="0" y2="1"><stop stop-color="#cce3e7" stop-opacity=".8"/><stop offset="1" stop-color="#a9c6d1" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 .5h22m-21.5 0v22" stroke="#cbdddd" opacity=".17"/></pattern>
+<pattern id="weave" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 0l7 7m0-7L0 7" stroke="#d0e1e8" stroke-opacity=".38"/><path d="M.5 0v7m0-6.5h7" stroke="#273d50" stroke-opacity=".35"/></pattern>
+<pattern id="stipple" width="14" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="2" r="1.4" fill="#edf0ec" opacity=".37"/><circle cx="11" cy="6" r=".9" fill="#e7f3ed" opacity=".53"/></pattern>
+</defs>
+<rect x="1" y="1" width="1228" height="418" rx="24" fill="url(#sky)" stroke="#87acb5" stroke-width="2"/><rect x="19" y="19" width="1192" height="382" rx="17" fill="url(#grid)" stroke="#98afb4" stroke-opacity=".68"/>
+<path d="M31 90V31h73m1022 0h73v59m0 241v58h-73m-1022 0H31v-58" fill="none" stroke="#e1c6a6" stroke-width="2"/>
+<path d="M20 314l114-83 60 35 89-77 77 72 65-64 115 90 143-77 52 50 92-78 111 97 77-57 97 63 99-46v112H20z" fill="#a7c7d4" opacity=".22"/>
+<path d="M29 338q142-44 258-12t244-8 185 9 176-2 307-8v72H29z" fill="url(#snow)" opacity=".62"/>
+<rect x="63" y="65" width="575" height="267" rx="12" fill="#2b3e4d" fill-opacity=".94" stroke="#9ab0b5"/>
+<text x="86" y="107" fill="#f2d6b1" font-size="17" letter-spacing="4" font-family="monospace">WINTER FIELD NOTEBOOK / 06</text><path d="M85 128h528" stroke="#9eb6b7" opacity=".52"/>
+<text x="81" y="199" fill="#f1f8f5" font-size="86" letter-spacing="-2" font-family="Georgia,serif">Frost Signal</text>
+<text x="86" y="236" fill="#d9e7e6" font-size="21" font-family="system-ui,sans-serif">Tactile controls for an imagined winter cabin</text>
+<text x="86" y="277" fill="#f0cfaa" font-size="16" letter-spacing="2" font-family="monospace">08 STANDALONE MECHANISMS</text>
+<text x="86" y="305" fill="#dae8e5" font-size="15" font-family="system-ui,sans-serif">Original work by Brajesh Kumar</text>
+<rect x="711" y="74" width="427" height="261" rx="21" fill="url(#metal)" stroke="#d4dfdb" stroke-width="2"/>
+<rect x="724" y="87" width="401" height="234" rx="14" fill="#39586b" stroke="#283e4b" stroke-width="4"/>
+<path d="M732 94h385v203l-36 16H768l-36-16z" fill="url(#canvas)" stroke="#cbd8dd"/><path d="M732 95h385v203l-36 16H768l-36-16z" fill="url(#weave)"/>
+<path d="M732 104q79 11 177 4t209-1m-383 176q97-3 174 3t208-4" stroke="url(#snow)" stroke-width="9" fill="none"/>
+<path d="M755 98v194m339-194v194" stroke="#edf2e9" stroke-opacity=".53" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M900 87h48v229h-48z" fill="#435363" stroke="#70868c"/>
+<rect x="865" y="163" width="119" height="57" rx="11" fill="url(#metal)" stroke="#e2d9bd" stroke-width="2"/>
+<rect x="882" y="179" width="85" height="25" rx="4" fill="#334852" stroke="#9caa9f"/>
+<path d="M947 180h22v23h-22z" fill="#ceaa86"/><rect x="725" y="96" width="30" height="211" fill="url(#stipple)" opacity=".64"/><rect x="1091" y="96" width="27" height="211" fill="url(#stipple)" opacity=".63"/>
+<g fill="#e3e9dc" stroke="#6c8892"><circle cx="735" cy="98" r="5"/><circle cx="1114" cy="98" r="5"/><circle cx="735" cy="308" r="5"/><circle cx="1114" cy="308" r="5"/></g><text x="711" y="359" fill="#e1ebdf" font-family="monospace" font-size="15" letter-spacing="3">FIG. A / INSULATED FLAP</text></svg>
