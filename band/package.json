@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/frost-signal-ui-band",
+  "version": "1.0.0",
+  "description": "Set the lower and upper snow-band marks without crossing them.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": "./band.js",
+  "files": [
+    "band.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frost-signal-ui.git",
+    "directory": "band"
+  }
+}
