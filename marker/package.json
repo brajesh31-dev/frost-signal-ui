@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/frost-signal-ui-marker",
+  "version": "1.0.0",
+  "description": "Select the demonstration trail marker, from rope to ladder to bridge.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": "./marker.js",
+  "files": [
+    "marker.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frost-signal-ui.git",
+    "directory": "marker"
+  }
+}
