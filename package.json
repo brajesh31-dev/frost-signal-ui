@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/frost-signal-ui",
+  "version": "1.0.0",
+  "description": "Winter shelter interface instruments: textiles, oxidized metal, frost and finite motion.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": {
+    ".": "./frost-signal-ui.js",
+    "./flap": "./flap/flap.js",
+    "./dial": "./dial/dial.js",
+    "./marker": "./marker/marker.js",
+    "./band": "./band/band.js",
+    "./tally": "./tally/tally.js",
+    "./clock": "./clock/clock.js",
+    "./window": "./window/window.js",
+    "./trim": "./trim/trim.js"
+  },
+  "files": [
+    "frost-signal-ui.js",
+    "flap/flap.js",
+    "dial/dial.js",
+    "marker/marker.js",
+    "band/band.js",
+    "tally/tally.js",
+    "clock/clock.js",
+    "window/window.js",
+    "trim/trim.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frost-signal-ui.git"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/chromium.mjs",
+    "build:pages": "node scripts/build-pages.mjs"
+  }
+}
