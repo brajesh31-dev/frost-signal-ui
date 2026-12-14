@@ -1,0 +1,14 @@
+# Frost Signal UI
+
+Eight browser-native winter shelter illustrations.
+
+- [Shelter Flap](flap/): Hold to load the buckle; release to lift the insulated flap.
+- [Warmth Dial](dial/): Choose a heat target; the analog needle catches and settles against the scale.
+- [Trail Marker](marker/): Select the demonstration trail marker, from rope to ladder to bridge.
+- [Snow Gauge Band](band/): Set the lower and upper snow-band marks without crossing them.
+- [Supply Tally](tally/): Use a lever to count four ration slots, then restore the demonstration tray.
+- [Check-in Clock](clock/): Run a short visual check-in, pause it, or return it to the start.
+- [Shutter Windows](window/): Open any combination of three textile-backed signal windows.
+- [Vent Balance](trim/): Split the illustrated intake between two vents and let the counterweight swing.
+- [API](docs/API.md)
+- [Release phases](PHASES.md)
