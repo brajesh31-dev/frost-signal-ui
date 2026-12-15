@@ -1,3 +1,5 @@
 # Security
 
-Report security issues through the repository’s private reporting option if available. If it isn't available, request an appropriate private channel without exposing credentials or vulnerability details in public. Include exact SHA or version and the affected component/workflow. The UI does not provide real rescue, navigation, weather, or equipment functionality.
+Use [private vulnerability reporting](https://github.com/brajesh31-dev/frost-signal-ui/security/advisories/new) when available, or a private contact explicitly listed by the maintainer. Do not post real credentials or exploitable details in a public issue. Revoke or rotate exposed credentials through the issuer promptly.
+
+Include affected tag/commit and channel, browser, expected and observed security impact and a redacted description. The controls do not govern a real site or equipment. Composed events are local values available to the host, not authority or evidence of a remote operation. Keep least-privilege actions and private registry credentials separate from repository content. Review exact CodeQL, redacted secret history and tracked-file malware workflows, and the native GitHub alert panels. See [Dependency policy](docs/DEPENDENCY_POLICY.md) and [Release](RELEASE.md).
