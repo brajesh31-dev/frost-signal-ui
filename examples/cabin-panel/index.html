@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frost Signal · Cabin panel</title>
+<style>
+:root{color-scheme:dark;background:#22303a;color:#e1edf0;font:1rem/1.55 system-ui,sans-serif}
+main{max-width:62rem;margin:auto;padding:1rem}
+a{color:#d0edea}
+.rack{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));align-items:start}
+.note{padding:1rem;border:1px solid #8caaad;background:#334750;border-radius:.45rem}
+button{font:inherit;min-height:2.75rem}
+button:focus-visible{outline:3px solid #ead7a2}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../../index.html">Frost Signal gallery</a> · <a href="../../docs/API.md">Component API</a></p>
+<h1>Fictional cabin panel</h1>
+<p>Choose a warmth target and open a textile-backed window. This example only mirrors local state, with no equipment connection or storage.</p>
+<section class="rack" aria-label="Cabin controls">
+<frost-dial></frost-dial>
+<frost-window></frost-window>
+</section>
+<section class="note" aria-label="Cabin settings">
+<h2>Current settings</h2>
+<p id="value"></p>
+<p id="status" role="status">No native edits yet.</p>
+<button type="button" id="restore">Restore initial settings</button>
+</section>
+</main>
+<script type="module">
+import '../../dial/dial.js';
+import '../../window/window.js';
+
+const dial=document.querySelector('frost-dial');
+const pane=document.querySelector('frost-window');
+const value=document.querySelector('#value');
+const status=document.querySelector('#status');
+const initial={warmth:dial.value,windows:pane.value};
+function render(){
+  const names=['left','middle','right'].filter((_,i)=>pane.value & (1<<i));
+  value.textContent='Warmth target: '+dial.value+'%; open windows: '+(names.join(', ')||'none')+'.';
+}
+document.querySelector('.rack').addEventListener('frost-value-change',event=>{
+  render();
+  status.textContent=event.target===dial?'Native warmth target changed.':'Native window setting changed.';
+});
+document.querySelector('#restore').addEventListener('click',()=>{
+  dial.value=initial.warmth;
+  pane.value=initial.windows;
+  render();
+  status.textContent='Initial settings restored.';
+});
+render();
+</script>
+</body>
+</html>
