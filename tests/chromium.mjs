@@ -13,7 +13,7 @@ const server=createServer(async(req,res)=>{
   let path=resolve(root,"."+decodeURIComponent(pathname)+(pathname.endsWith("/")?"index.html":""));
   if(!path.startsWith(root+sep))return res.writeHead(403).end();
   const body=await readFile(path);
-  const types={html:"text/html",css:"text/css",js:"text/javascript"};
+  const types={html:"text/html",css:"text/css",js:"text/javascript",svg:"image/svg+xml"};
   res.writeHead(200,{"Content-Type":types[path.split(".").pop()]||"text/plain"}).end(body);
  }catch{res.writeHead(404).end()}
 });
@@ -152,6 +152,19 @@ try{
   if(m==="window"){await key(" ","Space",32);await deep(m,"rt.querySelectorAll('input[data-bit]')[2].focus()");await key(" ","Space",32);assert.equal(await inspect(m,"e.value"),4);}
   if(m==="trim"){await key("End","End",35);assert.equal(await inspect(m,"e.value"),100);assert.equal(await style(m,".right","strokeWidth"),"3px");}
  }
+ await go("/examples/cabin-panel/","frost-dial");
+ assert.equal(await expr("document.querySelector('#value').textContent"),"Warmth target: 36%; open windows: left.");
+ await deep("dial","q('#a').focus()");
+ await key("End","End",35);
+ assert.equal(await expr("document.querySelector('#value').textContent"),"Warmth target: 100%; open windows: left.");
+ assert.equal(await expr("document.querySelector('#status').textContent"),"Native warmth target changed.");
+ await deep("window","rt.querySelectorAll('input[data-bit]')[1].focus()");
+ await key(" ","Space",32);
+ assert.equal(await expr("document.querySelector('#value').textContent"),"Warmth target: 100%; open windows: left, middle.");
+ await expr("document.querySelector('#restore').click()");
+ assert.equal(await expr("document.querySelector('#value').textContent"),"Warmth target: 36%; open windows: left.");
+ assert.equal(await expr("document.querySelector('#status').textContent"),"Initial settings restored.");
+ assert.equal(await expr("document.documentElement.scrollWidth <= innerWidth"),true);
  assert.deepEqual(errors,[]);
  console.log("Chromium: nine routes and exact Pages identity; flap hold/tap/cancel, deterministic dial poses, clock pause/resume, 390px native keyboard/touch and reduced motion.");
 }finally{
