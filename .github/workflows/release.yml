@@ -7,7 +7,7 @@ on:
         required: true
         type: string
       security_reviewed:
-        description: Confirm the open Dependabot alerts panel was reviewed
+        description: Confirm native security alerts and open review queues were checked
         required: true
         type: boolean
         default: false
@@ -30,6 +30,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 24.14.0
@@ -46,7 +48,8 @@ jobs:
           for q in issues pulls; do
             gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/$q?state=open&per_page=100" | jq -e 'flatten | length == 0'
           done
-          for w in pages.yml; do
+          gh api --paginate "repos/$GITHUB_REPOSITORY/branches?per_page=100" --jq '.[].name' | diff -u <(printf 'main\n') -
+          for w in pages.yml codeql.yml content-security.yml; do
             gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$w/runs?head_sha=$EXPECTED_SHA&branch=main&event=push&per_page=10" |
               jq -e --arg sha "$EXPECTED_SHA" '[.workflow_runs[] | select(.head_sha == $sha)][0].conclusion == "success"'
           done
