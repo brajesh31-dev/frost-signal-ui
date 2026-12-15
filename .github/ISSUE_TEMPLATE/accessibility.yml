@@ -1,0 +1,27 @@
+name: Accessibility report
+description: Report an input, focus, announcement or motion barrier
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional values, no site or personal information, and no credentials.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Name the element, browser and any screen reader."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or workflow
+      description: "List exact inputs and reduced-motion, zoom or color settings."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected outcome
+      description: "What could you not read or operate?"
+    validations:
+      required: true
