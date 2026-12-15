@@ -1,6 +1,8 @@
-![Frost Signal notebook plate showing an insulated flap and frost above the cabin sill](docs/visuals/hero.svg)
-
 # Frost Signal UI
+
+![Frost Signal notebook plate showing the original insulated flap and a frosted cabin sill](docs/visuals/hero.svg)
+
+[![Live studio](https://img.shields.io/badge/GitHub%20Pages-winter%20studio-456173)](https://brajesh31-dev.github.io/frost-signal-ui/) [![GitHub release](https://img.shields.io/github/v/release/brajesh31-dev/frost-signal-ui)](https://github.com/brajesh31-dev/frost-signal-ui/releases) [![MIT](https://img.shields.io/badge/license-MIT-a9c2be)](LICENSE)
 
 [MIT](LICENSE) · [API](docs/API.md) · [Motion study](docs/MOTION.md) · [Release and distribution](docs/DISTRIBUTION.md)
 
@@ -8,22 +10,32 @@ Eight browser-native winter-shelter instruments built around tactile outcomes: a
 
 ![Shelter flap sequence: buckle preload, clearance and powder, then settled opening](docs/visuals/motion.svg)
 
+## Contents
+
+- [❄️ Instrument collection](#instrument-collection)
+- [⚡ Try it](#try-it)
+- [🧩 Integration](#integration)
+- [📚 Documentation hub](#documentation-hub)
+- [License and support](#license-and-support)
+
 ## Instrument collection
 
-These are standalone browser entries you can serve from a checkout. The commands are distinct package names, not claims of publication; use the offline recipe until the exact registry version is visible.
+These are standalone browser entries. The tagged v1.0.0 GitHub Release carries the browser ZIP and nine archives, and the original workflow verified nine authenticated GitHub Packages installs. Public npm is a separate channel. Use the [distribution guide](docs/DISTRIBUTION.md) to select the correct install path.
 
-| Standalone entry | Element | What it does | Install after publication |
+| Standalone entry | Element | What it does | GitHub Packages install |
 | --- | --- | --- | --- |
-| [Shelter Flap](flap/index.html) | `frost-flap` | Hold to load the buckle; release to lift the insulated flap. | `npm install @brajesh31-dev/frost-signal-ui-flap` |
-| [Warmth Dial](dial/index.html) | `frost-dial` | Choose a heat target; the analog needle catches and settles against the scale. | `npm install @brajesh31-dev/frost-signal-ui-dial` |
-| [Trail Marker](marker/index.html) | `frost-marker` | Select the demonstration trail marker, from rope to ladder to bridge. | `npm install @brajesh31-dev/frost-signal-ui-marker` |
-| [Snow Gauge Band](band/index.html) | `frost-band` | Set the lower and upper snow-band marks without crossing them. | `npm install @brajesh31-dev/frost-signal-ui-band` |
-| [Supply Tally](tally/index.html) | `frost-tally` | Use a lever to count four ration slots, then restore the demonstration tray. | `npm install @brajesh31-dev/frost-signal-ui-tally` |
-| [Check-in Clock](clock/index.html) | `frost-clock` | Run a short visual check-in, pause it, or return it to the start. | `npm install @brajesh31-dev/frost-signal-ui-clock` |
-| [Shutter Windows](window/index.html) | `frost-window` | Open any combination of three textile-backed signal windows. | `npm install @brajesh31-dev/frost-signal-ui-window` |
-| [Vent Balance](trim/index.html) | `frost-trim` | Split the illustrated intake between two vents and let the counterweight swing. | `npm install @brajesh31-dev/frost-signal-ui-trim` |
+| [Shelter Flap](flap/index.html) | `frost-flap` | Hold to load the buckle; release to lift the insulated flap. | `npm install @brajesh31-dev/frost-signal-ui-flap@1.0.0` |
+| [Warmth Dial](dial/index.html) | `frost-dial` | Choose a heat target; the analog needle catches and settles against the scale. | `npm install @brajesh31-dev/frost-signal-ui-dial@1.0.0` |
+| [Trail Marker](marker/index.html) | `frost-marker` | Select the demonstration trail marker, from rope to ladder to bridge. | `npm install @brajesh31-dev/frost-signal-ui-marker@1.0.0` |
+| [Snow Gauge Band](band/index.html) | `frost-band` | Set the lower and upper snow-band marks without crossing them. | `npm install @brajesh31-dev/frost-signal-ui-band@1.0.0` |
+| [Supply Tally](tally/index.html) | `frost-tally` | Use a lever to count four ration slots, then restore the demonstration tray. | `npm install @brajesh31-dev/frost-signal-ui-tally@1.0.0` |
+| [Check-in Clock](clock/index.html) | `frost-clock` | Run a short visual check-in, pause it, or return it to the start. | `npm install @brajesh31-dev/frost-signal-ui-clock@1.0.0` |
+| [Shutter Windows](window/index.html) | `frost-window` | Open any combination of three textile-backed signal windows. | `npm install @brajesh31-dev/frost-signal-ui-window@1.0.0` |
+| [Vent Balance](trim/index.html) | `frost-trim` | Split the illustrated intake between two vents and let the counterweight swing. | `npm install @brajesh31-dev/frost-signal-ui-trim@1.0.0` |
 
 ## Try it
+
+Follow the [winter studio quickstart](QUICKSTART.md). To embed two controls together, try the [cabin panel](examples/cabin-panel/index.html), which records local native state without controlling outdoor equipment.
 
 ```sh
 npm run build:pages
@@ -59,6 +71,10 @@ The example is for a file served from the checkout root. A standalone module reg
 | Exact verification and immutable release | [Verification](docs/VERIFICATION.md) · [Release phases](PHASES.md) |
 | Contribution and issue routing | [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) |
 | Integration index and original art | [llms.txt](llms.txt) · [Notices](NOTICE.md) |
+
+## License and support
+
+Use the [docs index](docs/README.md), [Support](SUPPORT.md), [Contributing](CONTRIBUTING.md), and [Code of Conduct](CODE_OF_CONDUCT.md). See [Security](SECURITY.md) for private reports and [Privacy](PRIVACY.md) for host boundaries.
 
 Frost Signal illustrates UI mechanisms. It isn't a real heat gauge, rescue coordination tool, or wayfinding system. Do not rely on it for evacuation, navigation, weather assessment, or real equipment control.
 
