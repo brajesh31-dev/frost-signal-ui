@@ -8,4 +8,4 @@
 
 ## v1.0.0
 
-First stable release of Shelter Flap, Warmth Dial, Trail Marker, Snow Gauge Band, Supply Tally, Check-in Clock, Shutter Windows and Vent Balance. See [GitHub Release](https://github.com/brajesh31-dev/frost-signal-ui/releases/tag/v1.0.0) for the signed-off source tag and original archive checksums. The current maintenance does not move or republish that release.
+First stable release of Shelter Flap, Warmth Dial, Trail Marker, Snow Gauge Band, Supply Tally, Check-in Clock, Shutter Windows and Vent Balance. See [GitHub Release](https://github.com/brajesh31-dev/frost-signal-ui/releases/tag/v1.0.0) for the original source tag and original archive checksums. The current maintenance does not move or republish that release.
