@@ -1,0 +1,27 @@
+name: Feature request
+description: Describe a useful supported browser task
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional values, no site or personal information, and no credentials.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Who needs the feature?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or workflow
+      description: "What existing control comes closest?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected outcome
+      description: "How should keyboard, touch and reduced-motion users finish the task?"
+    validations:
+      required: true
