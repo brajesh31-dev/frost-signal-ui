@@ -1,3 +1,13 @@
 # Frost Signal UI
 
-See [llms.txt](llms.txt) for the full integration index.
+> Eight fictional winter-studio instruments using native inputs and original SVG. This is not a real weather, wayfinding, rescue or control system.
+
+- [Documentation index](docs/README.md)
+- [Quickstart](QUICKSTART.md)
+- [API](docs/API.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Motion](docs/MOTION.md)
+- [Installation](docs/INSTALLATION.md)
+- [Integration](docs/INTEGRATION.md)
+- [Accessibility](ACCESSIBILITY.md)
+- [Verification](docs/VERIFICATION.md)
